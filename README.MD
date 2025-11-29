@@ -43,9 +43,9 @@ Esto es especialmente efectivo en almacenamiento NVMe moderno, donde la latencia
 ### Estructura del Reporte
 El script genera un reporte de terminal limpio priorizando la información accionable:
 
-==================================================
-RESUMEN FINAL (0.45 segundos)
-==================================================
+
+### RESUMEN FINAL (0.45 segundos)
+
 Tamaño Total: 1.24 GB
 Archivos escaneados: 14,502
 
@@ -55,4 +55,5 @@ Top Directorios Pesados:
 
 Top Archivos > 100MB:
 [250.00 MB] /proyectos/db_dump.sql
+
 Ares AMF Arquitecto de Software
